@@ -19,12 +19,12 @@ document.querySelectorAll(".nav-links a").forEach((link) => {
 });
 
 // Pengunjung Website
-fetch("https://api.countapi.xyz/hit/viennash-portfolio.netlify.app/visits")
-  .then((response) => response.json())
-  .then((data) => {
-    document.getElementById("visitor-count").innerText = data.value;
+fetch('https://api.counterapi.dev/v1/viennash-portfolio/visits/up')
+  .then(response => response.json())
+  .then(data => {
+    document.getElementById('visitor-count').innerText = data.count;
   })
-  .catch((error) => {
-    console.error("Gagal memuat jumlah pengunjung:", error);
-    document.getElementById("visitor-count").innerText = "-";
+  .catch(error => {
+    console.error('Gagal memuat jumlah pengunjung:', error);
+    document.getElementById('visitor-count').innerText = '-';
   });
