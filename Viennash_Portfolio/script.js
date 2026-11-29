@@ -22,7 +22,8 @@ document.querySelectorAll(".nav-links a").forEach((link) => {
 fetch('https://api.counterapi.dev/v1/viennash-portfolio/visits/up')
   .then(response => response.json())
   .then(data => {
-    document.getElementById('visitor-count').innerText = data.count;
+    const jumlah = data.count ?? data.value ?? data.up ?? 1;
+    document.getElementById('visitor-count').innerText = jumlah;
   })
   .catch(error => {
     console.error('Gagal memuat jumlah pengunjung:', error);
