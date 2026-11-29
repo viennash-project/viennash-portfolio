@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Viennash Portfolio | Web Developer & Graphic Designer</title>
+    <!-- Menghubungkan ke file CSS eksternal -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
+  <body>
+    <!-- Navbar & Navigation (Dilengkapi Hamburger Menu Responsif) -->
+    <header class="navbar">
+      <div class="container nav-flex">
+        <a href="#" class="logo">
+          <span class="logo-dot"></span>
+          Viennash<span>_Portfolio</span>
+        </a>
+
+        <nav>
+          <ul class="nav-links" id="navLinks">
+            <li><a href="#tentang">Tentang</a></li>
+            <li><a href="#pengalaman">Pengalaman</a></li>
+            <li><a href="#karya">Karya Desain</a></li>
+            <li><a href="#web-proyek">Web Proyek</a></li>
+            <li><a href="#kontak" class="btn-nav">Hubungi Saya</a></li>
+          </ul>
+        </nav>
+
+        <!-- Tombol Hamburger untuk HP -->
+        <button class="menu-toggle" id="menuToggle" aria-label="Menu Toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Hero / Tentang & Biodata Diri -->
+    <section id="tentang" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="badge">Open for Freelance • Web & Design</span>
+          <h1>Halo, Saya <span>Viennash</span></h1>
+          <p class="hero-desc">
+            Seorang <strong>Software Engineer</strong> dan <em>freelance</em>
+            <strong>Web Developer</strong> serta
+            <strong>Graphic Designer</strong>. Menggabungkan ketelitian logika
+            pemrograman dengan estetika visual kreatif untuk mewujudkan proyek
+            digital impian Anda.
+          </p>
+
+          <!-- Tombol Aksi Utama -->
+          <div class="hero-btns">
+            <a
+              href="assets/viennash_cv.pdf"
+              target="_blank"
+              class="btn btn-primary"
+            >
+              <i data-lucide="file-text" class="icon-sm"></i>
+              <span>Lihat & Unduh CV</span>
+            </a>
+            <a href="#kontak" class="btn btn-outline">Order Freelance</a>
+          </div>
+
+          <!-- Tautan Media Sosial -->
+          <div class="social-bar">
+            <span class="social-label">Temukan saya di:</span>
+            <div class="social-links">
+              <a
+                href="https://www.tiktok.com/@vsh.code/"
+                target="_blank"
+                class="social-pill"
+                aria-label="TikTok"
+              >
+                <svg class="social-svg" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"
+                  />
+                </svg>
+                <span>TikTok</span>
+              </a>
+              <a
+                href="https://www.instagram.com/snashvie/"
+                target="_blank"
+                class="social-pill"
+                aria-label="Instagram"
+              >
+                <i data-lucide="instagram" class="icon-sm"></i>
+                <span>Instagram</span>
+              </a>
+              <a
+                href="https://www.threads.com/@snashvie"
+                target="_blank"
+                class="social-pill"
+                aria-label="Threads"
+              >
+                <i data-lucide="at-sign" class="icon-sm"></i>
+                <span>Threads</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Foto Profil dengan Efek Glowing & Animasi Gerak (Floating) -->
+        <div class="hero-img-wrapper">
+          <div class="photo-glow">
+            <img
+              src="assets/photo_me1.png"
+              alt="Foto Profil Viennash"
+              class="floating-img"
+              onerror="
+                this.src =
+                  'https://placehold.co/340x400/121217/d97706?text=Viennash+Portfolio'
+              "
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pengalaman, Pendidikan & Sertifikat -->
+    <section id="pengalaman" class="section bg-light">
+      <div class="container">
+        <h2 class="section-title">Pengalaman, Pendidikan & Sertifikasi</h2>
+        <p class="section-subtitle">
+          Riwayat profesional, kompetensi teknis, dan pencapaian akademik.
+        </p>
+
+        <div class="cv-timeline">
+          <!-- 1. Pekerjaan Saat Ini -->
+          <div class="cv-item">
+            <div class="cv-dot"></div>
+            <div class="cv-content">
+              <span class="cv-period">Pekerjaan Saat Ini</span>
+              <h3>HR Attendance</h3>
+              <p class="cv-role">Perusahaan Tekstil</p>
+              <p class="cv-desc">
+                Bertanggung jawab dalam pengelolaan, pencatatan, dan validasi
+                data kehadiran karyawan secara akurat di industri tekstil.
+                Mengandalkan kemampuan <em>critical thinking</em> dan ketelitian
+                tinggi dalam hal perhitungan data, serta tetap aktif
+                mendedikasikan diri untuk proyek <em>freelance</em> di bidang
+                web development dan desain grafis.
+              </p>
+            </div>
+          </div>
+
+          <!-- 2. Keahlian & Sertifikasi Resmi -->
+          <div class="cv-item">
+            <div class="cv-dot"></div>
+            <div class="cv-content">
+              <span class="cv-period">Keahlian & Sertifikasi Resmi</span>
+              <h3>Kompetensi Profesional & Sertifikasi BNSP</h3>
+              <p class="cv-role">
+                Web Dev, CorelDRAW, Digital Marketing & Microsoft Office
+              </p>
+              <p class="cv-desc">
+                <strong>Sertifikasi Resmi:</strong><br />
+                • Sertifikat BNSP — <em>Junior Programmer</em><br />
+                • Sertifikasi Desain Grafis, Digital Marketing, & Operator
+                Komputer.<br /><br />
+                <strong>Keahlian Utama:</strong><br />
+                Web Development (HTML/CSS/JS), Desain Grafis Vektor (CorelDRAW),
+                Digital Marketing, pengoperasian Microsoft Office, serta
+                kemampuan <em>critical thinking</em> dalam analisis dan
+                perhitungan data.
+              </p>
+            </div>
+          </div>
+
+          <!-- 3. Bidang Digital Marketing & Sales (Spesifik Riset & Penjualan) -->
+          <div class="cv-item">
+            <div class="cv-dot"></div>
+            <div class="cv-content">
+              <span class="cv-period">Digital Marketing & Market Research</span>
+              <h3>Pemasaran, Riset & Penjualan Online</h3>
+              <p class="cv-role">
+                Shopee, Google Ads, Landing Page & Merchandise Percetakan
+              </p>
+              <p class="cv-desc">
+                • Berpengalaman dalam pengelolaan strategi
+                <strong>pemasaran dan penjualan produk</strong> percetakan serta
+                <em>custom merchandise</em> (seperti mug, gantungan kunci, dan
+                produk sablon).<br />
+                • Melakukan riset pasar, analisis kompetitor, dan optimasi
+                <em>online search</em> melalui <strong>Shopee</strong> dan
+                <strong>Google Ads</strong>.<br />
+                • Merancang dan membangun <strong>landing page</strong> kustom
+                yang dioptimalkan untuk mendukung kampanye pemasaran serta
+                meningkatkan konversi penjualan digital.
+              </p>
+            </div>
+          </div>
+
+          <!-- 4. Pengalaman PKL -->
+          <div class="cv-item">
+            <div class="cv-dot"></div>
+            <div class="cv-content">
+              <span class="cv-period">Agustus — November 2024 (PKL)</span>
+              <h3>Instruktur & Administrasi Pelatihan Profesional</h3>
+              <p class="cv-role">Praktik Kerja Lapangan (PKL)</p>
+              <p class="cv-desc">
+                • Menjabat sebagai
+                <strong
+                  >Instruktur Muda Pelatihan Desain Grafis & Digital
+                  Marketing</strong
+                >
+                (Oktober – November 2024).<br />
+                • Menjabat sebagai
+                <strong>Administrasi Pelatihan Digital Marketing</strong>
+                (Agustus – Oktober 2024). Berperan aktif dalam mengelola
+                jalannya program pelatihan berbasis keterampilan kerja.
+              </p>
+            </div>
+          </div>
+
+          <!-- 5. Pelatihan Eksternal -->
+          <div class="cv-item">
+            <div class="cv-dot"></div>
+            <div class="cv-content">
+              <span class="cv-period">Tahun 2024</span>
+              <h3>Internet of Things (IoT) Programming Training</h3>
+              <p class="cv-role">Telkom University</p>
+              <p class="cv-desc">
+                Mengikuti dan menyelesaikan pelatihan intensif pemrograman IoT
+                yang diselenggarakan oleh Telkom University untuk memperluas
+                wawasan di bidang teknologi perangkat lunak dan keras.
+              </p>
+            </div>
+          </div>
+
+          <!-- 6. Pendidikan & Prestasi Akademik -->
+          <div class="cv-item">
+            <div class="cv-dot"></div>
+            <div class="cv-content">
+              <span class="cv-period"
+                >Latar Belakang Pendidikan & Prestasi</span
+              >
+              <h3>Pendidikan Formal — Rekayasa Perangkat Lunak (RPL)</h3>
+              <p class="cv-role">Juara Umum & Lulusan Terbaik</p>
+              <p class="cv-desc">
+                Memiliki rekam jejak akademik yang baik, konsisten meraih
+                predikat <strong>juara umum</strong>, serta berhasil lulus
+                sebagai
+                <strong
+                  >siswi terbaik kompetensi keahlian Rekayasa Perangkat Lunak
+                  (RPL)</strong
+                >.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portofolio Desain Grafis -->
+    <section id="karya" class="section">
+      <div class="container">
+        <h2 class="section-title">Portofolio Desain Grafis</h2>
+        <p class="section-subtitle">
+          Koleksi karya desain visual, poster, dan materi promosi yang dirancang
+          menggunakan CorelDRAW.
+        </p>
+
+        <div class="design-grid">
+          <div class="design-card">
+            <img
+              src="assets/design_promote_branding.png"
+              alt="Desain Poster 1"
+              onerror="
+                this.src =
+                  'https://placehold.co/400x300/121217/d97706?text=CorelDRAW+Design+1'
+              "
+            />
+            <div class="design-info">
+              <h3>Poster Promosi & Branding</h3>
+              <p>
+                Desain grafis vektor yang dirancang menggunakan CorelDRAW dengan
+                estetika modern dan tipografi bersih.
+              </p>
+            </div>
+          </div>
+          <div class="design-card">
+            <img
+              src="assets/media_social_content.png"
+              alt="Desain Feed 2"
+              onerror="
+                this.src =
+                  'https://placehold.co/400x300/121217/d97706?text=CorelDRAW+Design+2'
+              "
+            />
+            <div class="design-info">
+              <h3>Media Sosial & Konten Kreatif</h3>
+              <p>
+                Perancangan tata letak visual dan ilustrasi untuk kebutuhan
+                publikasi digital maupun cetak.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Web Development & Undangan Digital -->
+    <section id="web-proyek" class="section bg-light">
+      <div class="container">
+        <h2 class="section-title">Web Development & Undangan Digital</h2>
+        <p class="section-subtitle">
+          Contoh karya web interaktif yang siap pakai dan terbuka untuk
+          pemesanan freelance.
+        </p>
+
+        <div class="web-grid">
+          <div class="web-card">
+            <div class="web-tag">Web Undangan Pernikahan</div>
+            <h3>Undangan Digital Elegan</h3>
+            <p>
+              Dilengkapi fitur hitung mundur, navigasi peta lokasi, galeri, dan
+              buku tamu digital interaktif.
+            </p>
+            <a
+              href="https://wedding-card-vproject1.netlify.app"
+              target="_blank"
+              class="btn-demo"
+              >Click Here for Demo Live →</a
+            >
+          </div>
+          <div class="web-card">
+            <div class="web-tag">Web Kartu Ucapan Spesial</div>
+            <h3>Website Ucapan & Perayaan</h3>
+            <p>
+              Halaman web kustom untuk momen wisuda, ulang tahun, atau hari
+              besar dengan animasi halus.
+            </p>
+            <a
+              href="https://birthday-card-vproject1.netlify.app"
+              target="_blank"
+              class="btn-demo"
+              >Click Here for Demo Live →</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontak / Hubungi Saya -->
+    <section id="kontak" class="section contact-section">
+      <div class="container">
+        <div class="contact-box">
+          <h2>Mari Berkolaborasi Bersama Viennash</h2>
+          <p>
+            Tertarik bekerja sama untuk proyek web development, desain grafis
+            (CorelDRAW), atau kebutuhan digital profesional lainnya? Mari
+            terhubung melalui social media yang tertera atau melalui jalur resmi
+            di bawah ini:
+          </p>
+          <div class="contact-actions">
+            <a
+              href="https://mail.google.com/mail/?view=cm&fs=1&to=viennash.id@gmail.com&su=Halo%20Viennash,%20Saya%20ingin%20berkolaborasi"
+              target="_blank"
+              class="btn btn-primary"
+            >
+              Kirim Email ke viennash.id@gmail.com
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2026 Viennash Portfolio. All rights reserved.</p>
+    </footer>
+
+    <!-- Menghubungkan ke file JavaScript eksternal -->
+    <script src="script.js"></script>
+  </body>
+</html>
